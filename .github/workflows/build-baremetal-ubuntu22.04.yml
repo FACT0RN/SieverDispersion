@@ -101,7 +101,7 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: shrink/actions-docker-extract@f97780187d59e88f06a98b166a7e700c0f400314
+      - uses: shrink/actions-docker-extract@04c17c51a5b9fd93b7aed2e05e86c8fe2d90ee52
         with:
           image: "ghcr.io/fact0rn/sieverdispersion:sieverdispersion-base-gpu-ubuntu22.04"
           path: "/tmp/bin/."
