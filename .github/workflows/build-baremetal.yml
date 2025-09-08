@@ -23,7 +23,7 @@ jobs:
       # Thanks Claude
       - name: Check base image workflow status
         id: check_base
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         with:
           retries: 3
           script: |
